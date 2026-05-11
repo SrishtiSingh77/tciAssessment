@@ -14,6 +14,7 @@ backend/                  FastAPI API server
     models.py             SQLite ORM models
     schemas.py            Pydantic structured outputs
 ```
+<img width="641" height="1024" alt="image" src="https://github.com/user-attachments/assets/ccbbf1d2-a5e7-42e2-abab-ba76a961648c" />
 
 ## Tech Stack
 
