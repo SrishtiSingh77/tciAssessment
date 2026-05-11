@@ -16,20 +16,13 @@ backend/                  FastAPI API server
 ```
 <img width="641" height="1024" alt="image" src="https://github.com/user-attachments/assets/ccbbf1d2-a5e7-42e2-abab-ba76a961648c" />
 
-## Tech Stack
-
-- Frontend: React, Vite, TailwindCSS, shadcn-style UI primitives, Recharts, Axios
-- Backend: FastAPI, Python, Pydantic, SQLAlchemy, PyMuPDF, python-docx, ReportLab
-- AI: Gemini API with JSON-only prompts, Google Generative AI embeddings
-- Vector matching: Gemini embeddings when configured, local deterministic fallback for demos
-- Database: SQLite
 
 ## Gemini Model Justification
 
 The backend defaults to `gemini-1.5-pro` because the assignment explicitly allows it and it is strong for structured extraction, rubric reasoning, and long resume/JD context. The model is configured with low temperature and JSON response mode to reduce hallucinations and keep outputs schema-valid. Embeddings use `models/text-embedding-004` by default.
 
 If no Gemini key is configured, the app uses deterministic heuristic extraction and hash embeddings so reviewers can still run the full flow locally.
-
+Documentation of model used: https://ai.google.dev/gemini-api/docs/document-processing
 ## Backend Setup
 
 ```bash
