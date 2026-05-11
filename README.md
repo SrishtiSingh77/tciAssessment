@@ -76,7 +76,75 @@ Open `http://localhost:5173`. The frontend expects the backend at `http://localh
 ```bash
 VITE_API_URL=http://localhost:8000 npm run dev
 ```
+## Features
+Core Functionality
+Resume Parsing
 
+Multi-format support for PDF and DOCX files
+Extraction of personal information, skills, work experience, education, and projects
+AI-powered text understanding using Google Gemini 2.5 Flash
+Automatic data validation and structuring
+Resume Analysis
+
+Overall quality scoring based on multiple factors
+Skills assessment against industry standards
+Readability analysis using Flesch Reading Ease
+Grammar and language quality checking
+Identification of matched and missing skills
+AI-Powered Suggestions
+
+Personalized improvement recommendations
+Content enhancement suggestions
+Skills gap identification
+Formatting and structure improvements
+ATS optimization tips
+Job Matching
+
+Create and manage job postings
+Automatic skill-based matching
+Compatibility score calculation
+Missing skills identification
+Analytics Dashboard
+
+Platform-wide statistics
+Top skills analysis
+Average resume scores
+Trend visualization
+Web Interface
+The ResumeHub frontend provides an intuitive, modern interface with:
+
+Drag-and-drop resume upload
+Real-time processing progress
+Resume library management
+Interactive analysis visualization
+AI suggestions display
+Comprehensive analytics dashboard
+Technology Stack
+## Backend
+Framework: FastAPI (modern, high-performance Python web framework)
+AI/ML: Google Gemini API (advanced language understanding)
+NLP: spaCy (natural language processing)
+Grammar: LanguageTool Python (grammar and style checking)
+Readability: textstat (readability metrics)
+Database: SQLAlchemy ORM with SQLite
+Validation: Pydantic (data validation and serialization)
+Document Processing: PyMuPDF (PDF), python-docx (DOCX)
+Server: Uvicorn (ASGI server)
+## Frontend
+Framework: React 18 (component-based UI)
+Styling: Tailwind CSS (utility-first CSS framework)
+Build: Babel Standalone (in-browser JSX transformation)
+Icons: Custom SVG components
+## Database Schema
+Resume (main entity)
+PersonalInfo (one-to-one)
+Skills (many-to-many)
+WorkExperience (one-to-many)
+Projects (one-to-many)
+Education (one-to-many)
+ResumeScore (one-to-one)
+JobPosting (independent entity)
+ResumeJobMatch (many-to-many relationship)
 ## API Endpoints
 
 - `POST /upload` accepts pasted `jd_text`, multiple `resumes`, and optional `linkedin_profiles` JSON
